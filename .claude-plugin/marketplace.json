@@ -1,0 +1,5 @@
+{
+  "name": "winter-castle",
+  "owner": { "name": "alsrl4847-cmyk" },
+  "plugins": [{ "name": "winter-castle", "source": "./" }]
+}
